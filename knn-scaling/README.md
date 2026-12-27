@@ -1,4 +1,4 @@
-# Does scaling always help KNN?
+# Predicting exam scores: linear regression vs. KNN
 
 We predicted exam scores for 80 made-up students from hours studied, attendance, sleep, assignments finished and favorite music genre.
 
